@@ -28,7 +28,7 @@ a { color: inherit; }
 .archive { display: grid; padding: var(--top) var(--pad) 0; }
 .filter, .wall-box { grid-area: 1 / 1; }
 .filter { position: sticky; top: var(--top); align-self: start; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; pointer-events: none; }
-.f { pointer-events: auto; position: relative; padding-right: 22px; font-size: var(--big); font-weight: 800; line-height: 1.02; letter-spacing: -.07em; color: transparent; -webkit-text-stroke: 1.5px var(--ink); transition: color .2s; }
+.f { pointer-events: auto; position: relative; padding-right: 22px; font-size: calc(var(--big) * var(--fit, 1)); font-weight: 800; line-height: 1.02; letter-spacing: -.07em; color: transparent; -webkit-text-stroke: 1.5px var(--ink); transition: color .2s; }
 .f:hover { color: var(--stone); }
 .f[aria-pressed="true"] { color: var(--ink); }
 .f sup { position: absolute; top: .16em; right: 0; font-size: 13px; font-weight: 700; letter-spacing: 0; line-height: 1; -webkit-text-stroke: 0; color: var(--mute); }
@@ -91,7 +91,7 @@ a { color: inherit; }
   .me span { font-size: 12px; }
   .archive { display: block; padding: 0 var(--pad); }
   .filter { top: 0; flex-direction: row; justify-content: space-between; gap: 0; margin: 0 calc(-1 * var(--pad)) 10px; padding: 12px var(--pad) 12px; background: var(--paper); pointer-events: auto; }
-  .f { -webkit-text-stroke-width: 1px; padding-right: .26em; }
+  .f { -webkit-text-stroke-width: 1px; padding-right: .26em; font-size: calc(var(--big) * .9); }
   .f:last-child { padding-right: .26em; }
   .f sup { font-size: 10px; }
   .wall-box { margin-left: 0; }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>flash-capture · 박성민</title>
-<meta name="description" content="홈 화면 아이콘을 누르면 바로 받아 적는 음성 메모 웹앱">
+<meta name="description" content="휴대폰에서 말로 남긴 생각을 AI 에이전트 작업 환경의 To do 패널로 바로 보내는 음성 메모 웹앱">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
 <link rel="stylesheet" href="../../style.css">
 </head>
@@ -18,15 +18,15 @@
   <section class="d-head">
     <h1 class="d-title" style="--w:3.405">flash-capture</h1>
     <div class="d-sum">
-      <p class="d-line">홈 화면 아이콘을 누르면 바로 받아 적는 음성 메모 웹앱</p>
+      <p class="d-line">휴대폰에서 말로 남긴 생각을 AI 에이전트 작업 환경의 To do 패널로 바로 보내는 음성 메모 웹앱</p>
       <dl class="d-facts"><div><dt>상태</dt><dd><em>운영 중</em></dd></div><div><dt>시작</dt><dd>2026.11</dd></div><div><dt>역할</dt><dd>기획 · 개발</dd></div><div><dt>스택</dt><dd>Cloudflare Workers<br>Web Speech API</dd></div></dl>
     </div>
   </section>
   <div class="d-cover"><div class="cover t-stone"><p class="meta"><span>운영 중</span><span>2026.11</span></p><img class="shot" src="../../covers/flash-capture.png" alt="flash-capture 실행 화면" loading="lazy"></div></div>
-  <section class="d-row d-intro"><h2 class="d-k">개요</h2><div class="d-text"><p>휴대폰 홈 화면의 아이콘을 누르면 마이크가 켜진 채로 열리는 메모 웹앱입니다. 떠오른 생각을 말하거나 적어 바로 보냅니다.</p></div></section>
-  <section class="d-row"><h2 class="d-k"><span>01</span>문제</h2><div class="d-text"><p>생각이 났을 때 메모 앱을 찾아 열고 새 글을 만드는 몇 초 사이에 잊어버립니다.</p></div></section>
-<section class="d-row"><h2 class="d-k"><span>02</span>한 일</h2><div class="d-text"><p>앱을 열면 입력칸과 마이크가 바로 준비되고, 보내기 전에 보낼 곳(확인 큐, 할 일)과 영역(개인, 회사)을 한 번 눌러 바꿀 수 있습니다. 한 손으로 쓰도록 버튼을 화면 아래에 모았습니다.</p><p>브라우저 음성 인식(Web Speech API)을 쓰고, 안드로이드, iPhone, PC 어디서나 같은 주소로 열립니다. 전파가 안 잡히면 보낼 글을 기기에 쌓아 두었다가 다시 보냅니다(오프라인 보관함). 보내는 쪽 계약은 서버 문서로 정해 두었고, 바닐라 자바스크립트와 Cloudflare Workers로 만들었습니다.</p></div></section>
-<section class="d-row"><h2 class="d-k"><span>03</span>지금</h2><div class="d-text"><p>웹앱과 시험 코드는 완성돼 있고 마지막 작업은 2026-11-30입니다. 지금 매일 쓰고 있습니다.</p></div></section>
+  <section class="d-row d-intro"><h2 class="d-k">개요</h2><div class="d-text"><p>휴대폰 홈 화면 아이콘을 누르면 마이크가 켜진 채로 열리는 메모 웹앱입니다. 말하거나 적어서 보내면, PC에서 돌고 있는 AI 에이전트 작업 환경(claude-mods)의 To do 패널에 한 줄로 들어갑니다.</p></div></section>
+  <section class="d-row"><h2 class="d-k"><span>01</span>문제</h2><div class="d-text"><p>AI 에이전트 여러 개에게 일을 맡겨 두고 자리를 비우면, 그사이 떠오른 할 일이나 지시를 넘길 길이 마땅치 않습니다. 메모 앱에 적어 두면 PC 앞에 돌아와 다시 옮겨야 하고, 그 사이에 잊습니다.</p></div></section>
+<section class="d-row"><h2 class="d-k"><span>02</span>한 일</h2><div class="d-text"><p>앱을 열면 마이크가 바로 켜지고, 보내기 전에 보낼 곳(확인 큐, 할 일)과 영역(개인, 회사)을 한 번 눌러 고릅니다. 첫 문장은 짧은 제목으로, 전문은 본문으로 나눠 보냅니다. 전파가 안 잡히면 기기에 쌓아 두었다가 다시 보냅니다.</p><p>보낸 글은 동기화 서버를 거쳐 claude-mods의 To do 패널(확인 큐)에 &quot;PHONE에서 옴&quot; 표시를 달고 뜹니다. PC 앞에 돌아오면 그 패널에서 확인하고 에이전트 세션에 넘깁니다. 받는 쪽 접점(앱 전용 토큰, 같은 글이 두 번 들어가지 않게 하는 id, 다시 보낼 응답 코드)은 claude-mods 쪽과 문서로 맞춰 두었습니다.</p></div></section>
+<section class="d-row"><h2 class="d-k"><span>03</span>지금</h2><div class="d-text"><p>웹앱과 시험 코드를 마쳤고 매일 씁니다. 바닐라 자바스크립트와 브라우저 음성 인식(Web Speech API)으로 만들어 안드로이드, iPhone, PC 어디서나 같은 주소로 엽니다.</p></div></section>
   <div class="d-shots">
   <figure class="d-shot">
     <div class="d-frame"><img src="../../covers/flash-capture/1.png" alt="빈 입력 화면(보낼 곳과 영역 선택, 아래)" loading="lazy"></div>
