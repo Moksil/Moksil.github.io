@@ -67,6 +67,8 @@ a { color: inherit; }
 @container (aspect-ratio < 1) { .duo img { width: 88cqw; } .duo img + img { bottom: -4cqh; } }
 .duo.row { position: absolute; left: 6cqw; right: 6cqw; top: 17cqh; display: flex; gap: 3cqw; align-items: flex-start; }
 .duo.row img, .duo.row img + img { position: static; flex: var(--r) 1 0; min-width: 0; width: auto; }
+@container (aspect-ratio < 1) { .duo.row { left: 9cqw; right: -34cqw; } }
+@container (aspect-ratio >= 2) { .duo.row { left: 5cqw; right: -22cqw; } }
 .shots { position: absolute; left: 12cqw; top: 17cqh; display: flex; gap: 3cqw; }
 .shots img { display: block; flex: none; height: 96cqh; width: auto; }
 .shots img + img { display: none; }
@@ -176,7 +178,7 @@ a { color: inherit; }
 .d-hero img { display: block; width: 100%; height: auto; }
 .d-hero:not(.n1) { gap: 4%; padding: 5% 8%; background: var(--stone); justify-content: center; grid-auto-columns: minmax(0, 22em); }
 .d-hero:not(.n1) img { height: min(76vh, 52vw); object-fit: contain; }
-.d-hero.pair { display: flex; padding: 5%; align-items: flex-start; }
+.d-hero.pair { display: flex; padding: 5% max(5%, calc((100% - 72vh * var(--R, 3)) / 2)); align-items: flex-start; }
 .d-hero.pair img { flex: var(--r) 1 0; min-width: 0; height: auto; }
 .d-hero.tall img { height: min(86vh, 62vw); object-fit: contain; background: var(--stone); }
 .d-shots { display: flex; flex-direction: column; gap: 40px; margin-top: 120px; }
