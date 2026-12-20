@@ -3,37 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>공공기관 업무 도구 · 박성민</title>
-<meta name="description" content="공공기관 내부에서 쓰는 업무 보조 도구. 기관 이름과 화면은 공개하지 않는다">
+<title>그룹웨어 애드온 · 박성민</title>
+<meta name="description" content="회사 그룹웨어 옆에 붙여 쓰는 업무 도구 모음. 부서 일정, 리마인더, 투표·설문, 전체 메시지를 한 화면에서 다룬다">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
 <link rel="stylesheet" href="../../style.css">
 </head>
 <body class="detail">
 <header class="top">
   <a class="me" href="../../"><b>박성민</b><span>기획하고, 만들고, 운영합니다</span></a>
-  <p class="count">03 / 07</p>
+  <p class="count">03 / 08</p>
   <a class="top-link" href="../../">목록</a>
 </header>
 <main>
   <section class="d-head">
-    <h1 class="d-title ko" style="--w:3.310">공공기관 업무 도구</h1>
+    <h1 class="d-title ko" style="--w:3.310">그룹웨어 애드온</h1>
     <div class="d-sum">
-      <p class="d-line">공공기관 내부에서 쓰는 업무 보조 도구. 기관 이름과 화면은 공개하지 않는다</p>
-      <dl class="d-facts"><div><dt>상태</dt><dd><em>운영 중</em></dd></div><div><dt>시작</dt><dd>2026.11</dd></div><div><dt>역할</dt><dd>기획 · 개발 · 운영</dd></div><div><dt>스택</dt><dd>Supabase<br>PostgreSQL<br>TypeScript</dd></div></dl>
+      <p class="d-line">회사 그룹웨어 옆에 붙여 쓰는 업무 도구 모음. 부서 일정, 리마인더, 투표·설문, 전체 메시지를 한 화면에서 다룬다</p>
+      <dl class="d-facts"><div><dt>상태</dt><dd><em>운영 중</em></dd></div><div><dt>시작</dt><dd>2026.11</dd></div><div><dt>역할</dt><dd>기획 · 개발 · 운영</dd></div><div><dt>스택</dt><dd>Supabase<br>PostgreSQL<br>TypeScript<br>Cloudflare Pages</dd></div></dl>
     </div>
   </section>
-  <div class="d-cover"><div class="cover t-ink"><p class="meta"><span>운영 중</span><span>2026.11</span></p><p class="tt" style="line-height:0.94" aria-hidden="true"><span style="font-size:calc(min(86cqw, 51.32cqh) / 3.310)">공공기관</span><span style="font-size:calc(min(86cqw, 51.32cqh) / 1.680)">업무</span><span style="font-size:calc(min(86cqw, 51.32cqh) / 1.680)">도구</span></p></div></div>
-  <section class="d-row d-intro"><h2 class="d-k">개요</h2><div class="d-text"><p>공공기관 안에서 직원이 쓰는 업무 보조 웹 도구입니다. 기관과 화면은 공개하지 않습니다.</p></div></section>
-  <section class="d-row"><h2 class="d-k"><span>01</span>문제</h2><div class="d-text"><p>직원이 반복하는 업무를 한 화면에서 처리하게 하는 것이 목적입니다.</p></div></section>
-<section class="d-row"><h2 class="d-k"><span>02</span>한 일</h2><div class="d-text"><p>기획, 개발, 운영을 혼자 맡았습니다. 데이터는 Supabase(PostgreSQL)에 두고 권한은 행 단위(RLS)로 나눴습니다. 화면은 웹, 서버 쪽은 서버리스 함수입니다.</p><p>문구와 화면 규칙을 문서로 정해 두고, 바꿀 때마다 그 문서를 같이 고칩니다. 저장소 커밋은 1,500개가 넘습니다.</p></div></section>
-<section class="d-row"><h2 class="d-k"><span>03</span>지금</h2><div class="d-text"><p>실제 업무에서 운영 중이고 지금도 기능을 더하고 있습니다. 내부 도구라 주소, 화면, 코드는 공개하지 않습니다.</p></div></section>
-  
+  <div class="d-hero n1"><img src="../../covers/public-office-tool.png" alt="그룹웨어 애드온 실행 화면"></div>
+  <section class="d-row d-intro"><h2 class="d-k">개요</h2><div class="d-text"><p>회사에서 쓰는 그룹웨어(두레이)에 없는 기능을 웹 화면으로 만들어 옆에 붙인 도구입니다. 직원은 메신저로 받은 인증번호로 로그인하고, 알림도 같은 메신저로 받습니다.</p></div></section>
+  <section class="d-row"><h2 class="d-k"><span>01</span>문제</h2><div class="d-text"><p>그룹웨어에는 메일, 메신저, 캘린더가 다 있지만 부서 일정을 한눈에 보거나, 마감을 챙기거나, 회식 날짜를 정하는 일은 결국 메신저 대화와 엑셀로 합니다. 누가 답했고 누가 아직 안 냈는지는 사람이 일일이 셉니다.</p></div></section>
+<section class="d-row"><h2 class="d-k"><span>02</span>한 일</h2><div class="d-text"><p>기획, 개발, 운영을 혼자 맡았습니다. 부서 캘린더는 그룹웨어 일정을 가져와 부서원의 휴가, 출장, 교육을 한 달 달력에 모읍니다. 리마인더는 마감과 대상자를 정해 두면 1일 전, 3시간 전, 마감 때 아직 완료하지 않은 사람에게만 메신저로 다시 보냅니다. 그 밖에 일정 투표, 일반 투표, 익명 설문, 참석 확인, 부서와 사람을 골라 한 번에 보내는 전체 메시지가 있고, 관리자 화면에서 팝업 공지와 부서원 명단, 역할별 권한을 관리합니다.</p><p>데이터는 Supabase(PostgreSQL)에 두고 권한은 행 단위(RLS)로 나눴습니다. 화면은 Cloudflare Pages에 올린 웹이고, 메신저 발송과 일정 가져오기는 서버리스 함수가 합니다. 그룹웨어 연결 없이 예시 데이터로 도는 데모 페이지도 따로 만들었고, 빌드할 때 실제 직원 이름이 섞이면 멈추게 했습니다.</p><p>문구와 화면 규칙을 문서로 정해 두고, 바꿀 때마다 그 문서를 같이 고칩니다.</p></div></section>
+<section class="d-row"><h2 class="d-k"><span>03</span>지금</h2><div class="d-text"><p>실제 업무에서 운영 중이고 지금도 기능을 더하고 있습니다. 저장소 커밋은 1,500개가 넘습니다. 사내 도구라 주소와 코드는 공개하지 않고, 아래 화면은 데모 페이지의 예시 데이터입니다.</p></div></section>
+  <div class="d-shots">
+  <div class="d-set wide n2"><figure class="d-shot"><img src="../../covers/public-office-tool/1.png" alt="홈: 이번 주 부서 일정, 공지, 새 기능, 이용 가이드(예시 데이터)" loading="lazy"><figcaption><span>01</span>홈: 이번 주 부서 일정, 공지, 새 기능, 이용 가이드(예시 데이터)</figcaption></figure><figure class="d-shot"><img src="../../covers/public-office-tool/2.png" alt="부서 캘린더와 진행 중인 일정 투표" loading="lazy"><figcaption><span>02</span>부서 캘린더와 진행 중인 일정 투표</figcaption></figure></div>
+  <div class="d-set wide n2"><figure class="d-shot"><img src="../../covers/public-office-tool/3.png" alt="리마인더: 예정된 재알림과 대상자별 완료 상태" loading="lazy"><figcaption><span>03</span>리마인더: 예정된 재알림과 대상자별 완료 상태</figcaption></figure><figure class="d-shot"><img src="../../covers/public-office-tool/4.png" alt="받은 투표 목록과 익명 설문 응답 화면" loading="lazy"><figcaption><span>04</span>받은 투표 목록과 익명 설문 응답 화면</figcaption></figure></div>
+  <div class="d-set wide n1"><figure class="d-shot"><img src="../../covers/public-office-tool/5.png" alt="전체 메시지: 받을 사람 고르기와 메신저 미리보기" loading="lazy"><figcaption><span>05</span>전체 메시지: 받을 사람 고르기와 메신저 미리보기</figcaption></figure></div>
+  </div>
   
 </main>
-<a class="d-next" href="../flash-capture/">
+<a class="d-next" href="../work-knowledge-map/">
   <p class="d-next-k"><span>다음 프로젝트</span><span>운영 중</span></p>
-  <p class="d-next-title" style="--w:3.405">flash-capture</p>
-  <p class="d-next-line">휴대폰에서 말로 남긴 생각을 AI 에이전트 작업 환경의 To do 패널로 바로 보내는 음성 메모 웹앱</p>
+  <p class="d-next-title ko" style="--w:4.940">업무지식지도</p>
+  <p class="d-next-line">조직의 규정·지침·매뉴얼과 상위 법령을 그래프로 엮어, AI가 근거 조문과 함께 답하게 하는 지식지도와 MCP 플러그인</p>
 </a>
 <footer class="fine">
   <a href="../claude-mods/">이전 · claude-mods</a>
