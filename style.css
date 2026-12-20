@@ -13,7 +13,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; word-break: keep-all; scroll-behavior: smooth; }
+html { background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; word-break: keep-all; text-wrap: pretty; scroll-behavior: smooth; }
 body { font-size: 14px; line-height: 1.55; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 a { color: inherit; }
@@ -186,9 +186,9 @@ a { color: inherit; }
 .d-row + .d-row { margin-top: 72px; }
 .d-k { font-size: 13px; font-weight: 800; line-height: 1.5; letter-spacing: -.01em; padding-right: 32px; }
 .d-k span { display: block; color: var(--accent); font-size: 11px; font-weight: 700; margin-bottom: 2px; }
-.d-text { max-width: 36em; font-size: 15px; line-height: 1.8; }
+.d-text { max-width: 40em; font-size: 15px; line-height: 1.8; }
 .d-text p + p { margin-top: 1.1em; }
-.d-intro .d-text { font-size: 18px; font-weight: 600; line-height: 1.7; letter-spacing: -.01em; max-width: 30em; }
+.d-intro .d-text { font-size: 18px; font-weight: 600; line-height: 1.7; letter-spacing: -.01em; max-width: 36em; }
 
 .d-hero { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--gap); }
 .d-hero img { display: block; width: 100%; height: auto; }
@@ -255,3 +255,4 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .d-next-title { transition: none; }
 }
+.s { display: block; text-wrap: balance; }
