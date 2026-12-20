@@ -44,7 +44,7 @@ a { color: inherit; }
 .tile[hidden] { display: none; }
 .tile { grid-column: span var(--s4, 1); }
 @media (min-width: 1200px) {
-  .wall[data-free] { --cols: 12; grid-auto-rows: calc((100cqw - 11 * var(--gap)) / 12); }
+  .wall[data-free] { --cols: 12; grid-auto-rows: min(calc((100cqw - 11 * var(--gap)) / 12), calc((100vh - var(--top) - 32px - 7 * var(--gap)) / 8)); }
   .wall[data-free] .tile { grid-column: var(--px) / span var(--pw); grid-row: var(--py) / span var(--ph); }
 }
 
@@ -60,6 +60,7 @@ a { color: inherit; }
 .cover:has(.shot.fill) .meta { z-index: 1; }
 .cover .shot.whole { left: 7cqw; top: 15cqh; width: 86cqw; height: auto; box-shadow: 0 0 0 1px rgb(0 0 0 / .12); }
 @container (aspect-ratio >= 1) { .cover .shot.fill { object-fit: contain; } }
+.layers img { position: absolute; display: block; height: auto; box-shadow: 0 0 0 1px rgb(0 0 0 / .12), 0 1px 0 rgb(0 0 0 / .04); }
 .duo img { position: absolute; display: block; width: 60cqw; height: auto; box-shadow: 0 0 0 1px rgb(0 0 0 / .12); }
 .duo img:first-child { left: 6cqw; top: 17cqh; }
 .duo img + img { right: -4cqw; bottom: -6cqh; }
