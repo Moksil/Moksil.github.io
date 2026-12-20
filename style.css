@@ -3,7 +3,7 @@
   --ink: #111;
   --mute: #7c7c78;
   --stone: #e7e6e1;
-  --accent: #ff4a1c;
+  --accent: #2340ff;
   --pad: 48px;
   --gap: 10px;
   --rail: calc(var(--pad) + var(--big) * 1.59 + 56px);
@@ -45,7 +45,7 @@ a { color: inherit; }
 .tile { grid-column: span var(--s4, 1); }
 
 .cover { position: absolute; inset: 0; container-type: size; overflow: hidden; background: var(--tone); color: var(--on); }
-.t-accent { --tone: var(--accent); --on: var(--ink); }
+.t-accent { --tone: var(--accent); --on: #fff; }
 .t-stone { --tone: var(--stone); --on: var(--ink); }
 .t-ink { --tone: var(--ink); --on: #fff; }
 
