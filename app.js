@@ -26,6 +26,7 @@ function pack(prefs, k) {
 
 function lay(shown) {
   tiles.forEach((t) => (t.hidden = !shown.includes(t)));
+  wall.toggleAttribute("data-free", shown.length === tiles.length && tiles.every((t) => t.style.getPropertyValue("--px")));
   for (const k of [4, 3, 2]) {
     const spans = pack(shown.map((t) => Number(t.dataset.span)), k);
     shown.forEach((t, i) => t.style.setProperty(`--s${k}`, spans[i]));

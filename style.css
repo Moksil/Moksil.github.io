@@ -43,6 +43,10 @@ a { color: inherit; }
 .tile { position: relative; overflow: hidden; outline-offset: -2px; color: inherit; text-decoration: none; }
 .tile[hidden] { display: none; }
 .tile { grid-column: span var(--s4, 1); }
+@media (min-width: 1200px) {
+  .wall[data-free] { --cols: 12; grid-auto-rows: calc((100cqw - 11 * var(--gap)) / 12); }
+  .wall[data-free] .tile { grid-column: var(--px) / span var(--pw); grid-row: var(--py) / span var(--ph); }
+}
 
 .cover { position: absolute; inset: 0; container-type: size; overflow: hidden; background: var(--tone); color: var(--on); }
 .t-accent { --tone: var(--accent); --on: #fff; }
@@ -54,6 +58,7 @@ a { color: inherit; }
 @container (aspect-ratio < 1) { .shot { left: 14cqw; top: 15cqh; width: 100cqw; height: auto; } }
 .shot.fill, .cover .shot.fill { inset: 0; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
 .cover:has(.shot.fill) .meta { z-index: 1; }
+.cover .shot.whole { left: 7cqw; top: 15cqh; width: 86cqw; height: auto; box-shadow: 0 0 0 1px rgb(0 0 0 / .12); }
 @container (aspect-ratio >= 1) { .cover .shot.fill { object-fit: contain; } }
 .duo img { position: absolute; display: block; width: 60cqw; height: auto; box-shadow: 0 0 0 1px rgb(0 0 0 / .12); }
 .duo img:first-child { left: 6cqw; top: 17cqh; }
