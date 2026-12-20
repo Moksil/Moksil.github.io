@@ -5,14 +5,31 @@ const count = document.querySelector("[data-count]");
 const still = matchMedia("(prefers-reduced-motion: reduce)");
 let turn = 0;
 
-const lead = (n, k) => 1 + (k * Math.ceil(n / k) - n);
+const want = (s, k) => (k === 4 ? s : k === 3 ? (s >= 3 ? 2 : 1) : s >= 2 ? 2 : 1);
+
+function pack(prefs, k) {
+  const fill = [];
+  const row = [];
+  const out = prefs.map((p) => {
+    const s = want(p, k);
+    let r = fill.findIndex((f) => f + s <= k);
+    if (r < 0) r = fill.push(0) - 1;
+    fill[r] += s;
+    row.push(r);
+    return s;
+  });
+  fill.forEach((f, r) => {
+    if (f < k) out[row.lastIndexOf(r)] += k - f;
+  });
+  return out;
+}
 
 function lay(shown) {
-  tiles.forEach((t) => {
-    t.hidden = !shown.includes(t);
-    t.classList.toggle("lead", t === shown[0]);
-  });
-  for (const k of [4, 3, 2]) wall.style.setProperty(`--l${k}`, lead(shown.length, k));
+  tiles.forEach((t) => (t.hidden = !shown.includes(t)));
+  for (const k of [4, 3, 2]) {
+    const spans = pack(shown.map((t) => Number(t.dataset.span)), k);
+    shown.forEach((t, i) => t.style.setProperty(`--s${k}`, spans[i]));
+  }
   count.textContent = `${shown.length} Project${shown.length === 1 ? "" : "s"}`;
 }
 

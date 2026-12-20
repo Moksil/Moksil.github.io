@@ -38,11 +38,11 @@ a { color: inherit; }
 .wall {
   --cols: 4;
   --row: calc((100cqw - (var(--cols) - 1) * var(--gap)) / var(--cols) * 1.6);
-  display: grid; grid-template-columns: repeat(var(--cols), 1fr); grid-auto-rows: var(--row); gap: var(--gap);
+  display: grid; grid-template-columns: repeat(var(--cols), 1fr); grid-auto-rows: var(--row); grid-auto-flow: dense; gap: var(--gap);
 }
 .tile { position: relative; overflow: hidden; outline-offset: -2px; color: inherit; text-decoration: none; }
 .tile[hidden] { display: none; }
-.tile.lead { grid-column: span var(--l4); }
+.tile { grid-column: span var(--s4, 1); }
 
 .cover { position: absolute; inset: 0; container-type: size; overflow: hidden; background: var(--tone); color: var(--on); }
 .t-accent { --tone: var(--accent); --on: var(--ink); }
@@ -55,6 +55,17 @@ a { color: inherit; }
 .shot.fill, .cover .shot.fill { inset: 0; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
 .cover:has(.shot.fill) .meta { z-index: 1; }
 @container (aspect-ratio >= 1) { .cover .shot.fill { object-fit: contain; } }
+.shots { position: absolute; left: 12cqw; top: 17cqh; display: flex; gap: 3cqw; }
+.shots img { display: block; flex: none; height: 96cqh; width: auto; }
+.shots img + img { display: none; }
+.shots.tall img + img { display: block; }
+@container (aspect-ratio >= 1.5) { .shots.wide img:nth-child(2) { display: block; } }
+@container (aspect-ratio < 1) {
+  .shots { left: 14cqw; top: 15cqh; flex-direction: column; }
+  .shots img { width: 100cqw; height: auto; }
+  .shots.wide img + img { display: block; }
+  .shots.tall img + img { display: none; }
+}
 .tt { position: absolute; left: 6.5cqw; bottom: 4.5cqw; font-weight: 800; white-space: nowrap; }
 .tt span { display: block; letter-spacing: -.05em; }
 .tt.turn { bottom: 4cqw; left: 4cqw; writing-mode: vertical-rl; transform: rotate(180deg); line-height: .8; }
@@ -82,7 +93,7 @@ a { color: inherit; }
 
 @media (max-width: 1199px) {
   .wall { --cols: 3; }
-  .tile.lead { grid-column: span var(--l3); }
+  .tile { grid-column: span var(--s3, 1); }
 }
 
 @media (max-width: 999px) {
@@ -105,7 +116,7 @@ a { color: inherit; }
 
 @media (max-width: 699px) {
   .wall { --cols: 2; }
-  .tile.lead { grid-column: span var(--l2); }
+  .tile { grid-column: span var(--s2, 1); }
 }
 
 @media (max-width: 699px), (hover: none) {
