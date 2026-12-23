@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hangul-docs · 박성민</title>
+<meta name="description" content="한글(HWP) 문서를 Claude Code에서 읽고 만드는 플러그인. 한글 프로그램 없이 돌아간다">
+<meta property="og:title" content="hangul-docs · 박성민">
+<meta property="og:description" content="한글(HWP) 문서를 Claude Code에서 읽고 만드는 플러그인. 한글 프로그램 없이 돌아간다">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://moksil.github.io/p/hangul-docs/">
+<meta property="og:image" content="https://moksil.github.io/og.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+<link rel="stylesheet" href="../../style.css?v=3387211d">
+</head>
+<body>
+<header class="top">
+  <a class="me" href="../../">박성민</a>
+  <nav aria-label="연락처">
+    <a href="https://github.com/moksil">GitHub</a>
+    <a class="mail" href="mailto:psm901@naver.com">메일 보내기</a>
+  </nav>
+</header>
+<main class="case">
+  <section class="case-head">
+    <div>
+      <h1>hangul-docs</h1>
+      <p class="line"><span class="s">한글(HWP) 문서를 Claude Code에서 읽고 만드는 플러그인.</span> <span class="s">한글 프로그램 없이 돌아간다</span></p>
+      <p class="cta"><a href="https://github.com/Moksil/hangul-docs">GitHub에서 보기</a><span>소스와 설치 방법</span></p>
+    </div>
+    <dl><div><dt>결과</dt><dd>GitHub에 공개한 0.2.0, MIT 라이선스</dd></div><div><dt>상태</dt><dd>운영 중</dd></div><div><dt>시작</dt><dd>2026.12</dd></div><div><dt>역할</dt><dd>기획 · 개발</dd></div><div><dt>스택</dt><dd>Claude Code 플러그인, Node.js, Chrome·Edge 헤드리스, HWPX</dd></div></dl>
+  </section>
+  <div class="cover stone" style="view-transition-name:cover-hangul-docs"><img src="../../covers/hangul-docs/report-1.webp" style="left:12cqw;top:10cqh;width:36cqw" alt="hangul-docs 실행 화면"><img src="../../covers/hangul-docs/report-2.webp" style="left:52cqw;top:10cqh;width:36cqw" alt=""></div>
+  <section class="part"><h2>개요</h2><div class="text lead"><p><span class="s">공공기관과 회사에서 쓰는 한글 문서를 Claude Code에서 바로 읽고, 한글로 만든 듯한 보고서를 써서 한글 파일(HWPX)로 내보내는 플러그인입니다.</span> <span class="s">한글 프로그램이 없는 PC에서도 돌아갑니다.</span></p></div></section>
+  <section class="part"><h2>문제</h2><div class="text"><p><span class="s">공공기관과 회사 문서는 한글 파일이 많은데, AI 코딩 도구는 이 파일을 바로 읽거나 만들지 못합니다.</span> <span class="s">AI가 쓴 글을 보고서 양식에 다시 옮기는 일도 사람 몫으로 남습니다.</span></p></div></section>
+  <section class="part"><h2>스킬 세 개</h2><div class="text"><p><span class="s">read는 HWP⁠·HWPX⁠·PDF⁠·DOCX⁠·XLSX와 이미지를 마크다운으로 바꿔 읽고, 표도 살립니다.</span> <span class="s">report는 한글 보고서 모양의 A4 HTML을 만들고, 쪽 넘침과 짧게 끊긴 줄을 잽니다.</span> <span class="s">hwpx는 그 HTML을 HWPX로 옮긴 뒤, 다시 읽어 빠진 글이 없는지 확인합니다.</span></p><p><span class="s">문서를 읽는 부분은 다른 사람이 만든 MIT 라이선스 패키지 kordoc을 씁니다.</span></p><ul class="files"><li><a href="https://github.com/chrisryugj/kordoc">kordoc</a><span>문서를 읽는 데 쓴 패키지</span></li></ul></div></section>
+  <section class="part"><h2>예시 문서</h2><div class="text"><p><span class="s">지어낸 도서관 계획서 2쪽을 report로 만들고, hwpx로 옮기고, 그 파일을 다시 read로 읽었습니다.</span> <span class="s">HTML의 글 조각 67개 가운데 빠진 것은 없었습니다.</span> <span class="s">흐름도는 그림으로 들어가서 이 비교에서 뺐고, 한글 프로그램으로는 아직 열어 보지 않았습니다.</span></p><ul class="files"><li><a href="../../files/hangul-docs/hangul-docs-example.html">보고서 원본 열기</a><span>HTML</span></li><li><a href="../../files/hangul-docs/hangul-docs-example.hwpx" download>한글 파일 내려받기</a><span>HWPX</span></li><li><a href="../../files/hangul-docs/hangul-docs-example.md" download>다시 읽은 결과 내려받기</a><span>마크다운. 흐름도 그림은 들어 있지 않음</span></li></ul></div><div class="wides"><figure><a href="../../covers/hangul-docs/report-1.webp" aria-label="크게 보기: report로 만든 A4 HTML 1쪽"><img src="../../covers/hangul-docs/report-1.webp" width="1588" height="2240" alt="report로 만든 A4 HTML 1쪽" loading="lazy"></a><figcaption>report로 만든 A4 HTML 1쪽</figcaption></figure><figure><a href="../../covers/hangul-docs/report-2.webp" aria-label="크게 보기: report로 만든 A4 HTML 2쪽: 흐름도와 표"><img src="../../covers/hangul-docs/report-2.webp" width="1588" height="2240" alt="report로 만든 A4 HTML 2쪽: 흐름도와 표" loading="lazy"></a><figcaption>report로 만든 A4 HTML 2쪽: 흐름도와 표</figcaption></figure><figure><a href="../../covers/hangul-docs/hwpx-1.webp" aria-label="크게 보기: hwpx로 옮긴 파일 1쪽. 한글 프로그램 화면이 아니라 kordoc으로 그린 그림"><img src="../../covers/hangul-docs/hwpx-1.webp" width="1191" height="1684" alt="hwpx로 옮긴 파일 1쪽. 한글 프로그램 화면이 아니라 kordoc으로 그린 그림" loading="lazy"></a><figcaption>hwpx로 옮긴 파일 1쪽. 한글 프로그램 화면이 아니라 kordoc으로 그린 그림</figcaption></figure><figure><a href="../../covers/hangul-docs/hwpx-2.webp" aria-label="크게 보기: hwpx로 옮긴 파일 2쪽. 마찬가지로 kordoc으로 그린 그림"><img src="../../covers/hangul-docs/hwpx-2.webp" width="1191" height="1684" alt="hwpx로 옮긴 파일 2쪽. 마찬가지로 kordoc으로 그린 그림" loading="lazy"></a><figcaption>hwpx로 옮긴 파일 2쪽. 마찬가지로 kordoc으로 그린 그림</figcaption></figure></div></section>
+  <section class="part"><h2>설치</h2><div class="text"><p><span class="s">Claude Code에서 아래 두 줄을 차례로 칩니다.</span></p><pre>/plugin marketplace add Moksil/hangul-docs
+/plugin install hangul-docs@hangul-docs</pre></div></section>
+  
+  <section class="more">
+    <h2>다른 프로젝트</h2>
+    <ol class="index"><li><a href="../../p/public-office-tool/">
+  <b>그룹웨어 애드온</b><span>열고 이틀 만에 직원 324명 중 119명 접속</span><em>운영 중</em>
+</a></li>
+<li><a href="../../p/chagok-note/">
+  <b>차곡 노트</b><span>macOS·Windows 설치 파일 공개</span><em>베타 발표</em>
+</a></li>
+<li><a href="../../p/claude-mods/">
+  <b>claude-mods</b><span>mod 8개, 개발하는 날은 매일 사용</span><em>운영 중</em>
+</a></li>
+<li><a href="../../p/action-game/">
+  <b>action-game</b><span>직업 9개, Mac·Windows 개발판</span><em>진행 중</em>
+</a></li>
+<li><a href="../../p/tagme/">
+  <b>tagme</b><span>MVP 화면 제작 중</span><em>진행 중</em>
+</a></li></ol>
+  </section>
+</main>
+<footer class="foot">
+  <h2>연락</h2>
+  <a class="big-mail" href="mailto:psm901@naver.com">psm901@naver.com</a>
+  <p><a href="https://github.com/moksil">github.com/moksil</a><span>© 2026 박성민</span></p>
+</footer>
+</body>
+</html>

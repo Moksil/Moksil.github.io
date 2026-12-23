@@ -5,50 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>그룹웨어 애드온 · 박성민</title>
 <meta name="description" content="그룹웨어 옆에 붙여 쓰는 업무 도구와, 규정을 근거 조문으로 답하는 업무지식지도">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
-<link rel="stylesheet" href="../../style.css?v=0a5103a1">
+<meta property="og:title" content="그룹웨어 애드온 · 박성민">
+<meta property="og:description" content="그룹웨어 옆에 붙여 쓰는 업무 도구와, 규정을 근거 조문으로 답하는 업무지식지도">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://moksil.github.io/p/public-office-tool/">
+<meta property="og:image" content="https://moksil.github.io/og.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+<link rel="stylesheet" href="../../style.css?v=3387211d">
 </head>
-<body class="detail">
+<body>
 <header class="top">
-  <a class="me" href="../../"><b>박성민</b><span>기획하고, 만들고, 운영합니다</span></a>
-  <p class="count">03 / 05</p>
-  <a class="top-link" href="../../">목록</a>
+  <a class="me" href="../../">박성민</a>
+  <nav aria-label="연락처">
+    <a href="https://github.com/moksil">GitHub</a>
+    <a class="mail" href="mailto:psm901@naver.com">메일 보내기</a>
+  </nav>
 </header>
-<main>
-  <section class="d-head">
-    <h1 class="d-title ko" style="--w:3.310">그룹웨어 애드온</h1>
-    <div class="d-sum">
-      <p class="d-line"><span class="s">그룹웨어 옆에 붙여 쓰는 업무 도구와, 규정을 근거 조문으로 답하는 업무지식지도</span></p>
-      <dl class="d-facts"><div><dt>상태</dt><dd><em>운영 중</em></dd></div><div><dt>시작</dt><dd>2026.11</dd></div><div><dt>역할</dt><dd>기획 · 개발 · 운영</dd></div><div><dt>스택</dt><dd>Supabase<br>PostgreSQL<br>TypeScript<br>Cloudflare Pages<br>MCP<br>Claude API</dd></div></dl>
+<main class="case">
+  <section class="case-head">
+    <div>
+      <h1>그룹웨어 애드온</h1>
+      <p class="line"><span class="s">그룹웨어 옆에 붙여 쓰는 업무 도구와, 규정을 근거 조문으로 답하는 업무지식지도</span></p>
+      <p class="cta"><a href="https://work-addon-demo.pages.dev/">데모 둘러보기</a><span>예시 데이터로 도는 데모 페이지</span></p>
     </div>
-    <a class="d-cta" href="https://work-addon-demo.pages.dev/" rel="noopener"><span>예시 데이터로 도는 데모 페이지</span><b>데모 둘러보기</b><i aria-hidden="true">↗</i></a>
+    <dl><div><dt>결과</dt><dd>열고 이틀 만에 직원 324명 중 119명 접속</dd></div><div><dt>상태</dt><dd>운영 중</dd></div><div><dt>시작</dt><dd>2026.11</dd></div><div><dt>역할</dt><dd>기획 · 개발 · 운영</dd></div><div><dt>스택</dt><dd>Supabase, PostgreSQL, TypeScript, Cloudflare Pages, MCP, Claude API</dd></div></dl>
   </section>
-  <div class="d-hero n2 pair" style="--R:3.200"><img src="../../covers/public-office-tool/2.png" style="--r:1.600" alt="그룹웨어 애드온 실행 화면"><img src="../../covers/work-knowledge-map/full.png" style="--r:1.600" alt="그룹웨어 애드온 실행 화면"></div>
-  <section class="d-row d-intro"><h2 class="d-k">개요</h2><div class="d-text"><p><span class="s">회사 그룹웨어에 없는 기능을 웹으로 만들어 옆에 붙였습니다.</span> <span class="s">그 안의 업무지식지도는 규정·지침·법령을 엮어, 질문하면 조문 번호를 근거로 답합니다.</span></p></div></section>
-  <section class="d-row"><h2 class="d-k"><span>01</span>문제</h2><div class="d-text"><p><span class="s">부서 일정, 마감 챙기기, 회식 날짜 정하기를 메신저와 엑셀로 했습니다.</span></p><p><span class="s">규정 문의도 사람이 답했습니다.</span> <span class="s">지원부서 설문(20명)에서 단순 문의 응대에 주당 3.4시간을 쓰고, 그중 반복 질문의 58%는 이미 규정에 답이 있었습니다.</span></p></div></section>
-<section class="d-row"><h2 class="d-k"><span>02</span>업무 도구</h2><div class="d-text"><p><span class="s">부서 캘린더, 리마인더, 투표·설문, 전체 메시지, 관리자 화면을 혼자 기획하고 만들었습니다.</span> <span class="s">리마인더는 마감 전에 아직 완료하지 않은 사람에게만 메신저로 다시 알립니다.</span></p><p><span class="s">Supabase(PostgreSQL, 행 단위 권한)와 Cloudflare Pages로 돕니다.</span></p></div></section>
-<section class="d-row"><h2 class="d-k"><span>03</span>업무지식지도</h2><div class="d-text"><p><span class="s">규정 74개, 매뉴얼 항목 93개, 상위 법령 59개를 조문 단위로 쪼개 그래프로 이었습니다(점 3,083개, 선 4,679개).</span></p><p><span class="s">AI가 출발 조문을 고르고 참조·위임·전결 선을 따라 모은 조문만으로 답합니다.</span> <span class="s">답에는 근거 조문과 따라간 경로가 함께 나옵니다.</span> <span class="s">계약 검수와 지출처럼 단계가 있는 일은 순서와 협조결재까지 답합니다.</span> <span class="s">규정만으로 정하지 못한 물음은 소관 부서의 해석을 받아 다음 답부터 근거로 씁니다.</span></p></div></section>
-<section class="d-row"><h2 class="d-k"><span>04</span>플러그인(MCP)</h2><div class="d-text"><p><span class="s">같은 지도를 직원 각자의 AI(ChatGPT·Claude·Gemini)에 붙이는 플러그인으로도 냈습니다.</span> <span class="s">답은 직원의 AI가 만들고 지도는 근거만 주므로, 기관이 따로 내는 AI 비용이 없습니다.</span> <span class="s">사내 로그인으로 사람을 확인하고, 권한 없는 문서는 보이지 않습니다.</span></p></div></section>
-<section class="d-row"><h2 class="d-k"><span>05</span>지금</h2><div class="d-text"><p><span class="s">2026-12-17에 정식으로 열었고, 이틀 만에 전체 직원 324명 중 119명이 접속했습니다.</span> <span class="s">기관 공식 서비스로 도입하자는 사내 제안을 냈습니다.</span></p><p><span class="s">사내 도구라 코드는 공개하지 않고, 예시 데이터로 도는 데모 페이지만 열어 둡니다.</span></p></div></section>
-  <div class="d-shots">
-  <div class="d-set wide n2"><figure class="d-shot"><img src="../../covers/public-office-tool/1.png" alt="홈: 이번 주 부서 일정, 공지, 새 기능, 이용 가이드(예시 데이터)" loading="lazy"><figcaption><span>01</span>홈: 이번 주 부서 일정, 공지, 새 기능, 이용 가이드(예시 데이터)</figcaption></figure><figure class="d-shot"><img src="../../covers/public-office-tool/3.png" alt="리마인더: 예정된 재알림과 대상자별 완료 상태" loading="lazy"><figcaption><span>02</span>리마인더: 예정된 재알림과 대상자별 완료 상태</figcaption></figure></div>
-  <div class="d-set tall n2"><figure class="d-shot"><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/1.png" alt="모바일 홈: 이번 주 부서 일정과 공지를 첫 화면에서 본다" loading="lazy"></div></div></div><figcaption><span>03</span>모바일 홈: 이번 주 부서 일정과 공지를 첫 화면에서 본다</figcaption></figure><figure class="d-shot"><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/2.png" alt="모바일 부서 캘린더: 연차·출장·교육·회의와 회식 후보 날짜를 한 달 달력에" loading="lazy"></div></div></div><figcaption><span>04</span>모바일 부서 캘린더: 연차·출장·교육·회의와 회식 후보 날짜를 한 달 달력에</figcaption></figure></div>
-  <div class="d-set wide n2"><figure class="d-shot"><img src="../../covers/public-office-tool/4.png" alt="받은 투표 목록과 익명 설문 응답 화면" loading="lazy"><figcaption><span>05</span>받은 투표 목록과 익명 설문 응답 화면</figcaption></figure><figure class="d-shot"><img src="../../covers/public-office-tool/5.png" alt="전체 메시지: 받을 사람 고르기와 메신저 미리보기" loading="lazy"><figcaption><span>06</span>전체 메시지: 받을 사람 고르기와 메신저 미리보기</figcaption></figure></div>
-  <div class="d-set tall n2"><figure class="d-shot"><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/3.png" alt="모바일 리마인더: 마감까지 남은 시간, 재알림, 대상자 완료 현황" loading="lazy"></div></div></div><figcaption><span>07</span>모바일 리마인더: 마감까지 남은 시간, 재알림, 대상자 완료 현황</figcaption></figure><figure class="d-shot"><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/4.png" alt="모바일 설문: 마감·문항 수·공개 방식을 보고 바로 응답" loading="lazy"></div></div></div><figcaption><span>08</span>모바일 설문: 마감·문항 수·공개 방식을 보고 바로 응답</figcaption></figure></div>
-  <div class="d-set wide n2"><figure class="d-shot"><img src="../../covers/work-knowledge-map/1.png" alt="AI 질문: 답, 근거 조문 4개, 근거를 따라간 경로" loading="lazy"><figcaption><span>09</span>AI 질문: 답, 근거 조문 4개, 근거를 따라간 경로</figcaption></figure><figure class="d-shot"><img src="../../covers/work-knowledge-map/3.png" alt="규정 보기: 목차와 조문 원문" loading="lazy"><figcaption><span>10</span>규정 보기: 목차와 조문 원문</figcaption></figure></div>
-  <div class="d-set tall n2"><figure class="d-shot"><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/5.png" alt="모바일 AI 질문: 결론을 먼저 답하고 근거 조문 5개를 함께" loading="lazy"></div></div></div><figcaption><span>11</span>모바일 AI 질문: 결론을 먼저 답하고 근거 조문 5개를 함께</figcaption></figure><figure class="d-shot"><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/6.png" alt="모바일 규정 보기: 목차·시행일·개정본을 고르고 조문 원문 읽기" loading="lazy"></div></div></div><figcaption><span>12</span>모바일 규정 보기: 목차·시행일·개정본을 고르고 조문 원문 읽기</figcaption></figure></div>
-  </div>
-  <section class="d-row d-links"><h2 class="d-k">링크</h2><ul><li><a href="https://work-addon-demo.pages.dev/" rel="noopener"><b>데모 페이지 (예시 데이터)</b><span>work-addon-demo.pages.dev</span><i aria-hidden="true">↗</i></a></li></ul></section>
+  <div class="cover ink" style="view-transition-name:cover-public-office-tool"><img src="../../covers/work-knowledge-map/full.webp" style="left:20cqw;top:9cqh;width:92cqw" alt="그룹웨어 애드온 실행 화면"><div class="phone" style="left:5cqw;top:20cqh;width:25cqw"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/5.webp" alt=""></div></div></div></div>
+  <section class="part"><h2>개요</h2><div class="text lead"><p><span class="s">회사 그룹웨어에 없는 기능을 웹으로 만들어 옆에 붙였습니다.</span> <span class="s">그 안의 업무지식지도는 규정⁠·지침⁠·법령을 엮어, 질문하면 조문 번호를 근거로 답합니다.</span></p></div></section>
+  <section class="part"><h2>문제</h2><div class="text"><p><span class="s">부서 일정, 마감 챙기기, 회식 날짜 정하기를 메신저와 엑셀로 했습니다.</span></p><p><span class="s">규정 문의도 사람이 답했습니다.</span> <span class="s">지원부서 설문(20명)에서 단순 문의 응대에 주당 3.4시간을 쓰고, 그중 반복 질문의 58%는 이미 규정에 답이 있었습니다.</span></p></div></section>
+  <section class="part"><h2>업무 도구</h2><div class="text"><p><span class="s">부서 캘린더, 리마인더, 투표⁠·설문, 전체 메시지, 관리자 화면을 혼자 기획하고 만들었습니다.</span> <span class="s">리마인더는 마감 전에 아직 완료하지 않은 사람에게만 메신저로 다시 알립니다.</span></p><p><span class="s">Supabase(PostgreSQL, 행 단위 권한)와 Cloudflare Pages로 돕니다.</span></p></div><div class="wides"><figure><a href="../../covers/public-office-tool/1.webp" aria-label="크게 보기: 홈: 이번 주 부서 일정, 공지, 새 기능, 이용 가이드(예시 데이터)"><img src="../../covers/public-office-tool/1.webp" width="1440" height="900" alt="홈: 이번 주 부서 일정, 공지, 새 기능, 이용 가이드(예시 데이터)" loading="lazy"></a><figcaption>홈: 이번 주 부서 일정, 공지, 새 기능, 이용 가이드(예시 데이터)</figcaption></figure><figure><a href="../../covers/public-office-tool/2.webp" aria-label="크게 보기: 부서 캘린더와 진행 중인 일정 투표"><img src="../../covers/public-office-tool/2.webp" width="1440" height="900" alt="부서 캘린더와 진행 중인 일정 투표" loading="lazy"></a><figcaption>부서 캘린더와 진행 중인 일정 투표</figcaption></figure><figure><a href="../../covers/public-office-tool/3.webp" aria-label="크게 보기: 리마인더: 예정된 재알림과 대상자별 완료 상태"><img src="../../covers/public-office-tool/3.webp" width="1440" height="900" alt="리마인더: 예정된 재알림과 대상자별 완료 상태" loading="lazy"></a><figcaption>리마인더: 예정된 재알림과 대상자별 완료 상태</figcaption></figure><figure><a href="../../covers/public-office-tool/4.webp" aria-label="크게 보기: 받은 투표 목록과 익명 설문 응답 화면"><img src="../../covers/public-office-tool/4.webp" width="1440" height="900" alt="받은 투표 목록과 익명 설문 응답 화면" loading="lazy"></a><figcaption>받은 투표 목록과 익명 설문 응답 화면</figcaption></figure><figure><a href="../../covers/public-office-tool/5.webp" aria-label="크게 보기: 전체 메시지: 받을 사람 고르기와 메신저 미리보기"><img src="../../covers/public-office-tool/5.webp" width="1440" height="900" alt="전체 메시지: 받을 사람 고르기와 메신저 미리보기" loading="lazy"></a><figcaption>전체 메시지: 받을 사람 고르기와 메신저 미리보기</figcaption></figure></div><div class="talls"><figure><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/1.webp" width="780" height="1688" alt="모바일 홈: 이번 주 부서 일정과 공지를 첫 화면에서 본다" loading="lazy"></div></div></div><figcaption>모바일 홈: 이번 주 부서 일정과 공지를 첫 화면에서 본다</figcaption></figure><figure><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/2.webp" width="780" height="1688" alt="모바일 부서 캘린더: 연차·출장·교육·회의와 회식 후보 날짜를 한 달 달력에" loading="lazy"></div></div></div><figcaption>모바일 부서 캘린더: 연차⁠·출장⁠·교육⁠·회의와 회식 후보 날짜를 한 달 달력에</figcaption></figure><figure><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/3.webp" width="780" height="1688" alt="모바일 리마인더: 마감까지 남은 시간, 재알림, 대상자 완료 현황" loading="lazy"></div></div></div><figcaption>모바일 리마인더: 마감까지 남은 시간, 재알림, 대상자 완료 현황</figcaption></figure><figure><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/4.webp" width="780" height="1688" alt="모바일 설문: 마감·문항 수·공개 방식을 보고 바로 응답" loading="lazy"></div></div></div><figcaption>모바일 설문: 마감⁠·문항 수⁠·공개 방식을 보고 바로 응답</figcaption></figure></div></section>
+  <section class="part"><h2>업무지식지도</h2><div class="text"><p><span class="s">규정 74개, 매뉴얼 항목 93개, 상위 법령 59개를 조문 단위로 쪼개 그래프로 이었습니다(점 3,083개, 선 4,679개).</span></p><p><span class="s">AI가 출발 조문을 고르고 참조⁠·위임⁠·전결 선을 따라 모은 조문만으로 답합니다.</span> <span class="s">답에는 근거 조문과 따라간 경로가 함께 나옵니다.</span> <span class="s">계약 검수와 지출처럼 단계가 있는 일은 순서와 협조결재까지 답합니다.</span> <span class="s">규정만으로 정하지 못한 물음은 소관 부서의 해석을 받아 다음 답부터 근거로 씁니다.</span></p></div><div class="wides"><figure><a href="../../covers/work-knowledge-map/1.webp" aria-label="크게 보기: AI 질문: 답, 근거 조문 4개, 근거를 따라간 경로"><img src="../../covers/work-knowledge-map/1.webp" width="1440" height="900" alt="AI 질문: 답, 근거 조문 4개, 근거를 따라간 경로" loading="lazy"></a><figcaption>AI 질문: 답, 근거 조문 4개, 근거를 따라간 경로</figcaption></figure><figure><a href="../../covers/work-knowledge-map/full.webp" aria-label="크게 보기: 업무 지식 지도: 왼쪽은 분야별 규정 목록, 오른쪽은 노란 점(규정)과 둘레 고리(조문)로 이은 그래프"><img src="../../covers/work-knowledge-map/full.webp" width="2160" height="1350" alt="업무 지식 지도: 왼쪽은 분야별 규정 목록, 오른쪽은 노란 점(규정)과 둘레 고리(조문)로 이은 그래프" loading="lazy"></a><figcaption>업무 지식 지도: 왼쪽은 분야별 규정 목록, 오른쪽은 노란 점(규정)과 둘레 고리(조문)로 이은 그래프</figcaption></figure><figure><a href="../../covers/work-knowledge-map/3.webp" aria-label="크게 보기: 규정 보기: 목차와 조문 원문"><img src="../../covers/work-knowledge-map/3.webp" width="1440" height="900" alt="규정 보기: 목차와 조문 원문" loading="lazy"></a><figcaption>규정 보기: 목차와 조문 원문</figcaption></figure></div><div class="talls"><figure><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/5.webp" width="780" height="1688" alt="모바일 AI 질문: 결론을 먼저 답하고 근거 조문 5개를 함께" loading="lazy"></div></div></div><figcaption>모바일 AI 질문: 결론을 먼저 답하고 근거 조문 5개를 함께</figcaption></figure><figure><div class="phone"><div class="bz"><div class="scr"><div class="sb" aria-hidden="true"><b>9:41</b><i></i><s></s></div><img src="../../covers/public-office-tool/m/6.webp" width="780" height="1688" alt="모바일 규정 보기: 목차·시행일·개정본을 고르고 조문 원문 읽기" loading="lazy"></div></div></div><figcaption>모바일 규정 보기: 목차⁠·시행일⁠·개정본을 고르고 조문 원문 읽기</figcaption></figure></div></section>
+  <section class="part"><h2>플러그인(MCP)</h2><div class="text"><p><span class="s">같은 지도를 직원 각자의 AI(ChatGPT⁠·Claude⁠·Gemini)에 붙이는 플러그인으로도 냈습니다.</span> <span class="s">답은 직원의 AI가 만들고 지도는 근거만 주므로, 기관이 따로 내는 AI 비용이 없습니다.</span> <span class="s">사내 로그인으로 사람을 확인하고, 권한 없는 문서는 보이지 않습니다.</span></p></div></section>
+  <section class="part"><h2>지금</h2><div class="text"><p><span class="s">2026-12-17에 정식으로 열었고, 이틀 만에 전체 직원 324명 중 119명이 접속했습니다.</span> <span class="s">기관 공식 서비스로 도입하자는 사내 제안을 냈습니다.</span></p><p><span class="s">사내 도구라 코드는 공개하지 않고, 예시 데이터로 도는 데모 페이지만 열어 둡니다.</span></p></div></section>
+  
+  <section class="more">
+    <h2>다른 프로젝트</h2>
+    <ol class="index"><li><a href="../../p/chagok-note/">
+  <b>차곡 노트</b><span>macOS·Windows 설치 파일 공개</span><em>베타 발표</em>
+</a></li>
+<li><a href="../../p/claude-mods/">
+  <b>claude-mods</b><span>mod 8개, 개발하는 날은 매일 사용</span><em>운영 중</em>
+</a></li>
+<li><a href="../../p/hangul-docs/">
+  <b>hangul-docs</b><span>GitHub에 공개한 0.2.0, MIT 라이선스</span><em>운영 중</em>
+</a></li>
+<li><a href="../../p/action-game/">
+  <b>action-game</b><span>직업 9개, Mac·Windows 개발판</span><em>진행 중</em>
+</a></li>
+<li><a href="../../p/tagme/">
+  <b>tagme</b><span>MVP 화면 제작 중</span><em>진행 중</em>
+</a></li></ol>
+  </section>
 </main>
-<a class="d-next" href="../action-game/">
-  <p class="d-next-k"><span>다음 프로젝트</span><span>진행 중</span></p>
-  <p class="d-next-title" style="--w:3.170">action-game</p>
-  <p class="d-next-line"><span class="s">직업 아홉 개를 커맨드로 다루는 2D 벨트 스크롤 액션 RPG.</span> <span class="s">그림까지 코드로 직접 찍는다</span></p>
-</a>
-<footer class="fine">
-  <a href="../claude-mods/">이전 · claude-mods</a>
-  <a href="../../">목록</a>
-  <a href="#">맨 위로</a>
+<footer class="foot">
+  <h2>연락</h2>
+  <a class="big-mail" href="mailto:psm901@naver.com">psm901@naver.com</a>
+  <p><a href="https://github.com/moksil">github.com/moksil</a><span>© 2026 박성민</span></p>
 </footer>
 </body>
 </html>
